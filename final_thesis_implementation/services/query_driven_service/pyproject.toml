@@ -19,7 +19,7 @@ dependencies = [
 multimodal = [
   "chromadb>=0.5,<1",
   "google-generativeai>=0.8,<1",
-  "pillow>=10,<12",
+  "pillow>=10,<13",
   "torch>=2.4,<3",
   "transformers>=4.45,<5",
 ]
